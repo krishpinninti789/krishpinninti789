@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://linkedin.com/in/krishnavamsipinninti"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="32" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/krishnavamsi-pinninti-35b0b426a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="32" alt="LinkedIn"></a>
 <a href="mailto:krishpinninti789@gmail.com"><img src="https://img.shields.io/badge/Email-0A8F5B?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email"></a>
 <a href="https://yt-gpt-red.vercel.app"><img src="https://img.shields.io/badge/Try_Vidora-B35C00?style=for-the-badge&logo=vercel&logoColor=white" height="32" alt="Try Vidora"></a>
 
