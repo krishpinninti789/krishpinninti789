@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="860" alt="KrishnaVamsi Pinninti, Software Engineer. I build healthcare and AI products for the web, and make them load fast."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="860" alt="Software Engineer passionate about building impactful products, mastering technologies from the ground up, understanding how things work under the hood, and sharing knowledge to create meaningful impact."></picture>
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br>
 
-Hi, I'm Krishna 👋 I work mostly in **React, Next.js, TypeScript and Node.js**. At MediBuddy I worked on healthcare software that supports thousands of online consultations a day. Outside of that, I build and ship my own AI products.
+Hi, I'm Krishnavamsi 👋 I work mostly in **React, Next.js, TypeScript and Node.js**. At MediBuddy I worked on healthcare software that supports thousands of online consultations a day. Outside of that, I build and ship my own AI products.
 
 I like knowing how a system works, where it can fail, and how to make it better.
 
