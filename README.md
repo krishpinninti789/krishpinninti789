@@ -58,9 +58,9 @@ I got there by optimizing the critical rendering path, splitting code, lazy load
 
 | Area | Tools |
 | :-- | :-- |
-| **Frontend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,html,css&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,html,css&theme=light" height="40" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, HTML, CSS"></picture> |
-| **Backend and data** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,firebase,gcp&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,firebase,gcp&theme=light" height="40" alt="Node.js, Express, Python, MongoDB, Firebase, Google Cloud"></picture> |
-| **Workflow** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,jest,jenkins,vscode&theme=dark"><img src="https://skillicons.dev/icons?i=git,github,jest,jenkins,vscode&theme=light" height="40" alt="Git, GitHub, Jest, Jenkins, VS Code"></picture> |
+| **Frontend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Credux%2Ctailwind%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Credux%2Ctailwind%2Chtml%2Ccss&theme=light" height="40" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, HTML, CSS"></picture> |
+| **Backend and data** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpython%2Cmongodb%2Cfirebase%2Cgcp&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cpython%2Cmongodb%2Cfirebase%2Cgcp&theme=light" height="40" alt="Node.js, Express, Python, MongoDB, Firebase, Google Cloud"></picture> |
+| **Workflow** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cjest%2Cjenkins%2Cvscode&theme=dark"><img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cjest%2Cjenkins%2Cvscode&theme=light" height="40" alt="Git, GitHub, Jest, Jenkins, VS Code"></picture> |
 | **Also** | TanStack Query, Expo, OpenAI, Gemini, Pusher, Agora, Razorpay, Clerk |
 
 ## Learning now
