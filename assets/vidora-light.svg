@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="232" viewBox="0 0 410 232" role="img" aria-label="Vidora: A YouTube-style video app where you can ask questions about the video you’re watching. Gemini answers from the transcript. Built with Next.js 16, TypeScript, Firebase, YouTube API.">
+<title>Vidora: A YouTube-style video app where you can ask questions about the video you’re watching. Gemini answers from the transcript. Built with Next.js 16, TypeScript, Firebase, YouTube API.</title>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#12211c}
+.m{fill:#51625b} .a{fill:#0a8f5b} .b{font-weight:700} .s{font-weight:600}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="409" height="231" rx="14" fill="#f5f8f7" stroke="#d3dddA"/>
+<text x="24" y="48" class="b" font-size="25" letter-spacing="-.4">Vidora</text>
+<circle cx="29" cy="69" r="4" fill="#0a8f5b"/><text x="40" y="74" class="a s" font-size="13.5">Live demo</text>
+<rect x="290" y="24" width="96" height="60" rx="8" fill="#d5efe3" /><path d="M329 39l20 13l-20 13z" fill="#0a8f5b"/><rect x="298" y="74" width="80" height="4" rx="2" fill="#dde6e2" /><rect x="298" y="74" width="48" height="4" rx="2" fill="#0a8f5b" />
+<text x="24" y="112" font-size="14.5">A YouTube-style video app where you can</text><text x="24" y="132" font-size="14.5">ask questions about the video you’re watching.</text>
+<text x="24" y="178" font-size="14" class="m"><tspan class="b" font-size="27" style="fill:#12211c">Gemini</tspan><tspan dx="8">answers from the transcript</tspan></text>
+<text x="24" y="210" class="m" font-size="13">Next.js 16, TypeScript, Firebase, YouTube API</text>
+</svg>

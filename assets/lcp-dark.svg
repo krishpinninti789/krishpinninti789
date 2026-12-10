@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-label="Largest Contentful Paint cut from about 16 seconds to about 3 seconds on production pages">
+<title>Largest Contentful Paint cut from about 16 seconds to about 3 seconds on production pages</title>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#eef3f6}
+.m{fill:#9aa9b5} .a{fill:#3ddc97} .b{font-weight:700} .s{font-weight:600}
+.q,.w{transform-origin:112px 0;animation:q 20s linear infinite}.w{animation-name:w}
+ @keyframes q{0%{transform:scaleX(0)}15%,100%{transform:scaleX(1)}}@keyframes w{0%{transform:scaleX(0)}80%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="859" height="235" rx="14" fill="#111820" stroke="#2a3541"/>
+<text x="40" y="48" class="b" font-size="22">Largest Contentful Paint, before and after</text>
+<text x="40" y="72" class="m" font-size="15">Both bars fill in real time, so you can feel the difference.</text>
+<text x="40" y="121" class="s" font-size="16">After</text>
+<clipPath id="c1"><rect x="112" y="98" width="120" height="34" rx="7"/></clipPath>
+<rect x="112" y="98" width="120" height="34" rx="7" fill="#25303b" /><g clip-path="url(#c1)"><rect class="q" x="112" y="98" width="120" height="34" fill="#3ddc97"/></g><text x="246" y="123" class="b a" font-size="24">~3 s</text>
+<text x="40" y="169" class="s" font-size="16">Before</text>
+<clipPath id="c2"><rect x="112" y="146" width="640" height="34" rx="7"/></clipPath>
+<rect x="112" y="146" width="640" height="34" rx="7" fill="#25303b" /><g clip-path="url(#c2)"><rect class="w" x="112" y="146" width="640" height="34" fill="#ff7a5c"/></g><text x="766" y="171" class="b" style="fill:#ff7a5c" font-size="24">~16 s</text>
+<rect x="112" y="186" width="1" height="6" fill="#9aa9b5"/><text x="112" y="210" class="m" font-size="13" text-anchor="start">0 s</text><rect x="272" y="186" width="1" height="6" fill="#9aa9b5"/><text x="272" y="210" class="m" font-size="13" text-anchor="middle">4 s</text><rect x="432" y="186" width="1" height="6" fill="#9aa9b5"/><text x="432" y="210" class="m" font-size="13" text-anchor="middle">8 s</text><rect x="592" y="186" width="1" height="6" fill="#9aa9b5"/><text x="592" y="210" class="m" font-size="13" text-anchor="middle">12 s</text><rect x="751" y="186" width="1" height="6" fill="#9aa9b5"/><text x="752" y="210" class="m" font-size="13" text-anchor="end">16 s</text>
+</svg>
